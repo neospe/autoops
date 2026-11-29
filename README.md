@@ -1,7 +1,7 @@
 
 # autoops
 
-A multi-region data and service mesh operated by a Makefile. Designed for horizontal scalability across 150–200 nodes with minimal dependencies and strict supply-chain control.
+A multi-region data and service mesh run by a Makefile over SSH: encrypted overlay, replicated object storage, label-based ingress. Designed for 150–200 nodes, with no orchestrator, no shared state and a pinned, checksummed supply chain.
 
 ![Highly available data and service mesh](./architecture.svg)
 
