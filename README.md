@@ -3,6 +3,8 @@
 
 A multi-region data and service mesh run by a Makefile over SSH: encrypted overlay, replicated object storage, label-based ingress. Designed for 150–200 nodes, with no orchestrator, no shared state and a pinned, checksummed supply chain.
 
+Documentation: [autoops.readthedocs.io](https://autoops.readthedocs.io/)
+
 ![Highly available data and service mesh](./architecture.svg)
 
 ## Quickstart

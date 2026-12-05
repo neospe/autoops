@@ -6,3 +6,4 @@ assets/x86_64/
 assets/aarch64/
 assets/*/*.deb
 assets/garage-rpc-secret
+site/

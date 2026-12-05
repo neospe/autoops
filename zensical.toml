@@ -1,0 +1,67 @@
+[project]
+site_name = "autoops"
+site_url = "https://autoops.readthedocs.io/"
+site_description = "A multi-region data and service mesh run by a Makefile over SSH: WireGuard overlay, replicated S3 storage, label-based ingress with TLS. No Kubernetes, no orchestrator."
+site_author = "Stefan Pernes"
+copyright = "Copyright &copy; 2026 Stefan Pernes"
+repo_url = "https://github.com/neospe/autoops"
+repo_name = "neospe/autoops"
+edit_uri = "edit/master/docs/"
+nav = [
+  { "Home" = "index.md" },
+  { "Inventory" = "inventory.md" },
+  { "Nodes" = "nodes.md" },
+  { "Services" = "services.md" },
+  { "Operations" = "operations.md" },
+  { "Supply chain" = "supply-chain.md" },
+  { "Limits and extending" = "limits.md" },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/neospe/autoops"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
