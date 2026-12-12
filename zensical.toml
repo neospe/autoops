@@ -52,6 +52,11 @@ toggle.name = "Switch to system preference"
 icon = "fontawesome/brands/github"
 link = "https://github.com/neospe/autoops"
 
+[[project.extra.social]]
+icon = "lucide/notebook-pen"
+link = "https://neospe.github.io/"
+name = "Notes"
+
 [project.markdown_extensions]
 admonition = {}
 attr_list = {}

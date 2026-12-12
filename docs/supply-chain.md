@@ -1,7 +1,7 @@
 # Supply chain
 
 autoops keeps the software that ends up on the hosts pinned and checked, and avoids third-party package
-repositories and registries where it can.
+repositories and registries where it can. Background: [Who can put code on your servers?](https://neospe.github.io/notes/cluster-supply-chain/)
 
 | Software | Source | Pinned by |
 |---|---|---|

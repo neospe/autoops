@@ -51,6 +51,7 @@ read, write and owner access to it. The key is printed once: save it.
 
 `assets/garage.toml` keeps two copies of everything (`replication_factor = 2`), in different zones. The best
 setup is at least three nodes in three locations. All nodes get the same capacity; it is a relative weight.
+Background: [S3 across data centres with Garage, set up over SSH](https://neospe.github.io/notes/garage-across-zones/).
 
 The RPC secret is generated on the first run and kept in `assets/garage-rpc-secret` (in `.gitignore`).
 

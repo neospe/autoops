@@ -32,6 +32,8 @@ maintenance routines, e.g. backups.
 
 ## Rotating secrets
 
+Background: [Rotating every secret in a small cluster](https://neospe.github.io/notes/rotating-cluster-secrets/).
+
 **Redis password:** run `services` and `services-up` with a new `REDIS_PWD`. Redis, Traefik and traefik-kop
 restart with it. The routes stay in Redis meanwhile, so each bastion is without Traefik for about a second.
 

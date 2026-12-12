@@ -7,7 +7,7 @@ storage replicated across zones, and HTTPS ingress that routes to containers by 
 [pyinfra](https://pyinfra.com/) modules run from your machine. There is no orchestrator and no shared state, and
 every binary and package is pinned and checksummed.
 
-It is designed for 150–200 nodes.
+It is designed for 150–200 nodes. Background: [A service mesh without Kubernetes, from a Makefile](https://neospe.github.io/notes/mesh-without-kubernetes/).
 
 ![Highly available data and service mesh](https://raw.githubusercontent.com/neospe/autoops/master/architecture.svg)
 
